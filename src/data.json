@@ -1,0 +1,32 @@
+
+{
+  "skills": [
+    { "name": "Next.js", "level": 95 },
+    { "name": "CSS & Tailwind", "level": 90 },
+    { "name": "JavaScript", "level": 85 },
+    { "name": "React", "level": 90 },
+    { "name": "Material UI", "level": 80 }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Building responsive and dynamic websites from scratch using modern frameworks."
+    },
+    {
+      "title": "UI/UX Design",
+      "description": "Creating intuitive and visually appealing user interfaces for a seamless user experience."
+    },
+    {
+      "title": "API Integration",
+      "description": "Connecting your front-end applications to backend services and third-party APIs."
+    }
+  ],
+  "projects": [
+    { "id": 1, "image": "https://picsum.photos/seed/1/400/300" },
+    { "id": 2, "image": "https://picsum.photos/seed/2/400/300" },
+    { "id": 3, "image": "https://picsum.photos/seed/3/400/300" },
+    { "id": 4, "image": "https://picsum.photos/seed/4/400/300" },
+    { "id": 5, "image": "https://picsum.photos/seed/5/400/300" },
+    { "id": 6, "image": "https://picsum.photos/seed/6/400/300" }
+  ]
+}
